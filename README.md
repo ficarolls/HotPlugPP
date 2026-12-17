@@ -25,7 +25,7 @@ cmake --build build --config Release --target build_host_app build_sample_plugin
 ./build/bin/host_app ./build/bin/libsample_plugin.so
 ```
 
-See [BUILD](https://github.com/fica99/HotPlugPP/wiki/BUILD) for detailed build instructions and platform-specific guidance.
+See [BUILD](https://github.com/ficarolls/HotPlugPP/wiki/BUILD) for detailed build instructions and platform-specific guidance.
 
 Examples and tests are configured with `EXCLUDE_FROM_ALL`, so they are not built by the default `cmake --build build` invocation. Build the targets you need explicitly.
 
@@ -76,7 +76,7 @@ public:
 HOTPLUGPP_CREATE_PLUGIN(MyPlugin)
 ```
 
-See [TUTORIAL](https://github.com/fica99/HotPlugPP/wiki/TUTORIAL) for a complete step-by-step guide.
+See [TUTORIAL](https://github.com/ficarolls/HotPlugPP/wiki/TUTORIAL) for a complete step-by-step guide.
 
 ## Using the Plugin Loader
 
@@ -112,7 +112,7 @@ int main() {
 }
 ```
 
-See [API](https://github.com/fica99/HotPlugPP/wiki/API) for complete API documentation.
+See [API](https://github.com/ficarolls/HotPlugPP/wiki/API) for complete API documentation.
 
 `checkAndReload()` must be called from your host thread. The background watcher only marks the plugin as pending reload and coalesces duplicate change events; all unload/reload work happens on the caller thread when `checkAndReload()` is invoked.
 
@@ -136,11 +136,11 @@ See [API](https://github.com/fica99/HotPlugPP/wiki/API) for complete API documen
 
 ## Documentation
 
-📖 **[Wiki](https://github.com/fica99/HotPlugPP/wiki)** — Full documentation
+📖 **[Wiki](https://github.com/ficarolls/HotPlugPP/wiki)** — Full documentation
 
-- **[BUILD](https://github.com/fica99/HotPlugPP/wiki/BUILD)** - Detailed build instructions for all platforms
-- **[TUTORIAL](https://github.com/fica99/HotPlugPP/wiki/TUTORIAL)** - Step-by-step plugin creation guide
-- **[API](https://github.com/fica99/HotPlugPP/wiki/API)** - Complete API reference
+- **[BUILD](https://github.com/ficarolls/HotPlugPP/wiki/BUILD)** - Detailed build instructions for all platforms
+- **[TUTORIAL](https://github.com/ficarolls/HotPlugPP/wiki/TUTORIAL)** - Step-by-step plugin creation guide
+- **[API](https://github.com/ficarolls/HotPlugPP/wiki/API)** - Complete API reference
 - **[Hot-Reload Watcher](docs/hot-reload-watcher.md)** - `efsw` integration, polling fallback, and verification steps
 - **[Multi-Agent Workflow](docs/multi-agent-workflow.md)** - Autonomous multi-agent development process
 - **[CONTRIBUTING.md](CONTRIBUTING.md)** - Contribution guidelines
